@@ -1,0 +1,1 @@
+print("Este es el tercer archivo de python, hecho en la clase 02")
